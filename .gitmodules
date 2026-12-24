@@ -33,9 +33,9 @@
 	url = ../mutint-recurrent
 	branch = main
 
-[submodule "mutint-circos"]
-	path = mutint-circos
-	url = ../mutint-circos
+[submodule "mutint-genome"]
+	path = mutint-genome
+	url = ../mutint-genome
 	branch = main
 
 [submodule "mutint-phylogeny"]
