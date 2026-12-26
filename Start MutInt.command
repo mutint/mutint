@@ -64,10 +64,9 @@ fi
 
 They include the Python that gets MutInt going, and installing them takes a few minutes and no decisions. Once MutInt has run once it installs a Python of its own and never needs these again."
 
-# `start` hardcodes port 8000 and does no pre-flight bind check, so without this a launch
-# while one is already up would migrate, print a success banner, open a browser tab pointed
-# at the server that is already running, and only then die with "That port is already in
-# use" -- the error arriving after the success.
+# This always launches on `start`'s default port, 8000, and `start` refuses a port already in
+# use. Somebody who double-clicked an icon wants the MutInt that is running rather than that
+# refusal, so open it. (`./mutint start --port N`, from a terminal, is how to run a second.)
 #
 # Clicking the Dock icon cannot cause that (LaunchServices runs one instance per bundle id
 # and drops the second launch; verified), but the two entry points can: a server started

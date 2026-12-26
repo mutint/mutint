@@ -56,7 +56,7 @@ On first run, MutInt will automatically:
 3. Install external tools components need using Conda (`env/tools/`)
 4. Start PostgreSQL for database support.
 5. Create a default admin user (`admin` / `admin`)
-6. Open your default web browser to `http://127.0.0.1:8000`, signed in as `admin`
+6. Open your default web browser to `http://127.0.0.1:8000`, signed in as `admin` (use `./mutint start --port 8124` for another port)
 
 Expect the first run to take several minutes while these components install. The next time you restart, it should be quicker.
 

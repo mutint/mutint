@@ -112,8 +112,8 @@ MutInt**. Quit the app to do that. The log is a file you can reopen later, or at
 report, and the previous run is kept beside it as `data/server.log.1`.
 
 Clicking the icon again while MutInt is already running opens the browser rather than starting
-a second server — the dev server is fixed to port 8000, so a second one would only collide with
-the first. (macOS will not run two copies of an application anyway; the check is there because
+a second server. The app always uses port 8000, so a second one would only collide with the
+first; from a terminal, `./mutint start --port 8124` serves on another port. (macOS will not run two copies of an application anyway; the check is there because
 the `.command` and the app can be used against each other.)
 
 ### Updating
