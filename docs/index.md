@@ -26,7 +26,6 @@ mutint/
 ├── mutint-core/      the platform
 ├── mutint-compare/   ┐
 ├── mutint-phylogeny/ ├─ plugins, each its own repository
-├── mutint-needle/    │
 ├── mutint-breseq/    │
 ├── mutint-api/       ┘
 └── mutint           the entry script

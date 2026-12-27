@@ -43,11 +43,6 @@
 	url = ../mutint-phylogeny
 	branch = main
 
-[submodule "mutint-needle"]
-	path = mutint-needle
-	url = ../mutint-needle
-	branch = main
-
 [submodule "mutint-breseq"]
 	path = mutint-breseq
 	url = ../mutint-breseq

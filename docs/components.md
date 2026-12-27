@@ -9,7 +9,6 @@ this one are an inventory of what this deployment actually has.
 | **mutint-core** | the platform: experiments, samples, mutations, import, export, the genome browser |
 | **mutint-compare** | the cross-sample mutation table at `/compare/`, with its Show menu of convergent and fixed mutations |
 | **mutint-phylogeny** | a maximum-parsimony tree over an experiment's samples |
-| **mutint-needle** | the needle plot, as a panel on the Overview |
 | **mutint-breseq** | breseq runs on uploaded reads, queued for the background worker |
 | **mutint-api** | the public read API at `/api/`, for another MutInt to pull public data from |
 | **mutint-isescan** | ISEScan on the reference genome, merging the IS elements it predicts into the annotation |
