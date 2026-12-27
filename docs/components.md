@@ -16,6 +16,7 @@ this one are an inventory of what this deployment actually has.
 | **mutint-refsniff** | identifying the reference genome from a sample of reads, before an experiment has one |
 | **mutint-fastqc** | FastQC reports on the reads a breseq run is made from, linked from each sample |
 | **mutint-specificity** | the Specificity page: whether evolution was specific to each treatment |
+| **mutint-phylopic** | PhyloPic silhouettes of bacteria, beside the organism on the Overview |
 
 `/about` in a running instance is the live version of this table: it reports every installed
 component with its version and git revision, so it is accurate for *your* checkout in a way

@@ -72,3 +72,7 @@
 	path = mutint-specificity
 	url = ../mutint-specificity
 	branch = main
+[submodule "mutint-phylopic"]
+	path = mutint-phylopic
+	url = ../mutint-phylopic
+	branch = main
