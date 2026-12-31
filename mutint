@@ -404,9 +404,10 @@ else:
     # Auto-install and re-exec under venv if not already inside it.
     if os.path.normpath(sys.prefix) != os.path.normpath(_VENV):
         # Before the sentinel check, so a new version's requirements.txt and tools.txt are the
-        # ones the install below reads. Only for `start`: that is the verb that also migrates,
-        # and code newer than the schema is the one state an update must never leave behind.
-        if _verb == 'start':
+        # ones the install below reads. Only for `start` and `serve`: those are the verbs that
+        # also migrate, and code newer than the schema is the one state an update must never
+        # leave behind.
+        if _verb in ('start', 'serve'):
             # On a restart asked for from /update/ this process is the same pid that owned
             # the cluster a moment ago, exec'd over itself (mutint_update/restart.py), so the
             # cluster is still running here and update.backup() takes its pg_dump before the
